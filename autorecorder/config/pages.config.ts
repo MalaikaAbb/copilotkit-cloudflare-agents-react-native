@@ -181,6 +181,6 @@ export const PAGES = definePages([
     extraTabs: [
       { filePath: 'MyCopilotApp/pages/subagents/src/DelegationLog.tsx', startLine: 1, endLine: 26 },
     ],
-    prompt: 'Write a short paragraph about solar power.',
+    prompt: 'Use your research, writing and critique sub-agents to write a short paragraph about solar energy.',
   },
 ]);
