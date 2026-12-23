@@ -30,9 +30,13 @@
    "child": false,
    "docPath": "",
    "reachable": "sidebar",
-   "status": "–",
-   "findings": [],
-   "notes": [],
+   "status": "❌",
+   "findings": [
+    1
+   ],
+   "notes": [
+    "Issue: only sets up CopilotKit's built-in agent (Node server.ts), never a Cloudflare agent; the guide pages' \"quickstart's agent\" (src/index.ts) is never created on any React Native page."
+   ],
    "links": []
   },
   {
@@ -43,7 +47,7 @@
    "child": false,
    "docPath": "prebuilt-components",
    "reachable": "sidebar",
-   "status": "–",
+   "status": "✅",
    "findings": [],
    "notes": [],
    "links": []
@@ -56,7 +60,7 @@
    "child": false,
    "docPath": "custom-look-and-feel/markdown",
    "reachable": "sidebar",
-   "status": "–",
+   "status": "✅",
    "findings": [],
    "notes": [],
    "links": []
@@ -69,7 +73,7 @@
    "child": false,
    "docPath": "custom-look-and-feel/headless-ui",
    "reachable": "sidebar",
-   "status": "–",
+   "status": "✅",
    "findings": [],
    "notes": [],
    "links": []
@@ -82,7 +86,7 @@
    "child": false,
    "docPath": "multimodal-attachments",
    "reachable": "sidebar",
-   "status": "–",
+   "status": "✅",
    "findings": [],
    "notes": [],
    "links": []
@@ -95,9 +99,13 @@
    "child": false,
    "docPath": "frontend-tools",
    "reachable": "sidebar",
-   "status": "–",
-   "findings": [],
-   "notes": [],
+   "status": "✅",
+   "findings": [
+    7
+   ],
+   "notes": [
+    "Note: the agent snippet's instructions name change_background, not filter_tasks (the model called it anyway)."
+   ],
    "links": []
   },
   {
@@ -108,9 +116,13 @@
    "child": false,
    "docPath": "generative-ui/tool-based",
    "reachable": "sidebar",
-   "status": "–",
-   "findings": [],
-   "notes": [],
+   "status": "✅",
+   "findings": [
+    7
+   ],
+   "notes": [
+    "Note: same agent snippet as Frontend Tools (instructions name change_background, not the chart tool)."
+   ],
    "links": []
   },
   {
@@ -121,7 +133,7 @@
    "child": false,
    "docPath": "generative-ui/tool-rendering",
    "reachable": "sidebar",
-   "status": "–",
+   "status": "✅",
    "findings": [],
    "notes": [],
    "links": []
@@ -134,9 +146,13 @@
    "child": false,
    "docPath": "generative-ui/state-rendering",
    "reachable": "sidebar",
-   "status": "–",
-   "findings": [],
-   "notes": [],
+   "status": "❌",
+   "findings": [
+    2
+   ],
+   "notes": [
+    "Issue: the frontend renders a researcher agent's status/draft/completed/total; the only agent code shown is the notes tool (set_notes), so the panel stays Idle / 0 of ? (2/2 probes)."
+   ],
    "links": []
   },
   {
@@ -147,7 +163,7 @@
    "child": false,
    "docPath": "shared-state",
    "reachable": "sidebar",
-   "status": "–",
+   "status": "✅",
    "findings": [],
    "notes": [],
    "links": []
@@ -160,7 +176,7 @@
    "child": false,
    "docPath": "shared-state/rendering-in-app",
    "reachable": "sidebar",
-   "status": "–",
+   "status": "✅",
    "findings": [],
    "notes": [],
    "links": []
@@ -173,7 +189,7 @@
    "child": false,
    "docPath": "shared-state/streaming",
    "reachable": "sidebar",
-   "status": "–",
+   "status": "✅",
    "findings": [],
    "notes": [],
    "links": []
@@ -186,7 +202,7 @@
    "child": false,
    "docPath": "shared-state/agent-readonly",
    "reachable": "sidebar",
-   "status": "–",
+   "status": "✅",
    "findings": [],
    "notes": [],
    "links": []
@@ -199,7 +215,7 @@
    "child": false,
    "docPath": "human-in-the-loop",
    "reachable": "sidebar",
-   "status": "–",
+   "status": "✅",
    "findings": [],
    "notes": [],
    "links": []
@@ -212,9 +228,13 @@
    "child": false,
    "docPath": "human-in-the-loop/useInterrupt",
    "reachable": "sidebar",
-   "status": "–",
-   "findings": [],
-   "notes": [],
+   "status": "❌",
+   "findings": [
+    3
+   ],
+   "notes": [
+    "Issue: resolve({ chosen_label, chosen_time }) is refused by the adapter: RUN_ERROR INVALID_RESUME \"needs a payload of { approved: boolean }\" (2/2 probes)."
+   ],
    "links": []
   },
   {
@@ -225,9 +245,13 @@
    "child": false,
    "docPath": "human-in-the-loop/headless",
    "reachable": "sidebar",
-   "status": "–",
-   "findings": [],
-   "notes": [],
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Issue: resolve({ chosen_time, chosen_label }) is refused: RUN_ERROR INVALID_RESUME \"needs a payload of { approved: boolean }\" (2/2 probes)."
+   ],
    "links": []
   },
   {
@@ -238,9 +262,13 @@
    "child": false,
    "docPath": "human-in-the-loop/governed-actions",
    "reachable": "sidebar",
-   "status": "–",
-   "findings": [],
-   "notes": [],
+   "status": "✅",
+   "findings": [
+    6
+   ],
+   "notes": [
+    "Note: the useInterrupt section's backend is a LangChain Python agent.py; the useHumanInTheLoop pattern works."
+   ],
    "links": []
   },
   {
@@ -251,9 +279,13 @@
    "child": false,
    "docPath": "multi-agent/subagents",
    "reachable": "sidebar",
-   "status": "–",
-   "findings": [],
-   "notes": [],
+   "status": "❌",
+   "findings": [
+    5
+   ],
+   "notes": [
+    "Issue: no React Native frontend for the delegation log and no supervisor instructions; the harness stand-in (ADDED DelegationLog) shows delegation works once the prompt names the sub-agents."
+   ],
    "links": []
   }
  ]

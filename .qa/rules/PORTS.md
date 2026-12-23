@@ -262,3 +262,8 @@ Never 3000 / 8000 (QA-RULES §4). A new repo takes a free block and is added to 
 |  | 8372 | page runtimes (MyCopilotApp/runtime/pages-server.ts), one per guide page with a Cloudflare agent |
 |  | 8373 | page agents Worker (backend/, wrangler dev): one Durable Object class per page agent |
 |  | 8379 | device mirror (autorecorder/actions/android-mirror.ts, started by the recorder): the emulator screen as the demo window |
+| copilotkit-strands-python-react-native (`strands-python/react-native`) | 8380 | Metro (React Native dev server); the debug app reaches it at 10.0.2.2:8380 |
+|  | 8381 | quickstart Copilot Runtime (MyCopilotApp/server.ts, built-in agent) |
+|  | 8382 | page runtimes (MyCopilotApp/runtime/pages-server.ts), one per guide page with a Strands agent |
+|  | 8383 | Strands agent server (backend/agent_server.py) |
+|  | 8389 | device mirror (autorecorder/actions/android-mirror.ts, started by the recorder): the emulator screen as the demo window |
