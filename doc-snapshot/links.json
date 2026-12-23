@@ -1,0 +1,107 @@
+{
+ "root": "react-native/cloudflare-agents",
+ "savedAt": "2026-12-23",
+ "pages": {
+  "/react-native/cloudflare-agents/multi-agent/subagents": [
+   "/react-native/cloudflare-agents/shared-state",
+   "/react-native/cloudflare-agents/shared-state/streaming"
+  ],
+  "/react-native/cloudflare-agents/generative-ui": [
+   "/react-native/cloudflare-agents/custom-look-and-feel/headless-ui",
+   "/react-native/cloudflare-agents/generative-ui/state-rendering",
+   "/react-native/cloudflare-agents/generative-ui/tool-based",
+   "/react-native/cloudflare-agents/generative-ui/tool-rendering",
+   "/react-native/cloudflare-agents/human-in-the-loop"
+  ],
+  "/react-native/cloudflare-agents/frontend-tools": [
+   "/react-native/cloudflare-agents/generative-ui/tool-based",
+   "/react-native/cloudflare-agents/generative-ui/tool-rendering",
+   "/react-native/cloudflare-agents/human-in-the-loop",
+   "/react-native/cloudflare-agents/quickstart"
+  ],
+  "/react-native/cloudflare-agents/telemetry": [],
+  "/react-native/cloudflare-agents/build-with-agents": [],
+  "/react-native/cloudflare-agents": [
+   "/react-native/cloudflare-agents/backend/copilot-runtime",
+   "/react-native/cloudflare-agents/build-with-agents",
+   "/react-native/cloudflare-agents/cli"
+  ],
+  "/react-native/cloudflare-agents/community-frameworks": [],
+  "/react-native/cloudflare-agents/generative-ui/tool-based": [
+   "/react-native/cloudflare-agents/custom-look-and-feel/headless-ui",
+   "/react-native/cloudflare-agents/generative-ui/tool-rendering",
+   "/react-native/cloudflare-agents/human-in-the-loop"
+  ],
+  "/react-native/cloudflare-agents/custom-look-and-feel/markdown": [
+   "/react-native/cloudflare-agents/generative-ui/tool-rendering",
+   "/react-native/cloudflare-agents/quickstart"
+  ],
+  "/react-native/cloudflare-agents/prebuilt-components": [
+   "/react-native/cloudflare-agents/custom-look-and-feel/headless-ui",
+   "/react-native/cloudflare-agents/human-in-the-loop/useInterrupt",
+   "/react-native/cloudflare-agents/multimodal-attachments",
+   "/react-native/cloudflare-agents/quickstart"
+  ],
+  "/react-native/cloudflare-agents/custom-look-and-feel/headless-ui": [
+   "/react-native/cloudflare-agents/custom-look-and-feel/markdown",
+   "/react-native/cloudflare-agents/generative-ui/tool-rendering",
+   "/react-native/cloudflare-agents/human-in-the-loop/headless",
+   "/react-native/cloudflare-agents/prebuilt-components",
+   "/react-native/cloudflare-agents/programmatic-control",
+   "/react-native/cloudflare-agents/quickstart"
+  ],
+  "/react-native/cloudflare-agents/multimodal-attachments": [],
+  "/react-native/cloudflare-agents/generative-ui/tool-rendering": [
+   "/react-native/cloudflare-agents/custom-look-and-feel/headless-ui",
+   "/react-native/cloudflare-agents/frontend-tools"
+  ],
+  "/react-native/cloudflare-agents/generative-ui/state-rendering": [
+   "/react-native/cloudflare-agents/custom-look-and-feel/headless-ui",
+   "/react-native/cloudflare-agents/shared-state",
+   "/react-native/cloudflare-agents/shared-state/streaming"
+  ],
+  "/react-native/cloudflare-agents/shared-state/streaming": [
+   "/react-native/cloudflare-agents/shared-state"
+  ],
+  "/react-native/cloudflare-agents/shared-state/rendering-in-app": [
+   "/react-native/cloudflare-agents/shared-state",
+   "/react-native/cloudflare-agents/shared-state/agent-readonly",
+   "/react-native/cloudflare-agents/shared-state/streaming"
+  ],
+  "/react-native/cloudflare-agents/shared-state": [
+   "/react-native/cloudflare-agents/programmatic-control",
+   "/react-native/cloudflare-agents/shared-state/agent-readonly",
+   "/react-native/cloudflare-agents/shared-state/rendering-in-app",
+   "/react-native/cloudflare-agents/shared-state/streaming"
+  ],
+  "/react-native/cloudflare-agents/shared-state/agent-readonly": [
+   "/react-native/cloudflare-agents/shared-state",
+   "/react-native/cloudflare-agents/shared-state/streaming"
+  ],
+  "/react-native/cloudflare-agents/human-in-the-loop/headless": [
+   "/react-native/cloudflare-agents/human-in-the-loop",
+   "/react-native/cloudflare-agents/human-in-the-loop/useInterrupt",
+   "/react-native/cloudflare-agents/programmatic-control"
+  ],
+  "/react-native/cloudflare-agents/human-in-the-loop": [
+   "/react-native/cloudflare-agents/custom-look-and-feel/headless-ui",
+   "/react-native/cloudflare-agents/human-in-the-loop/headless",
+   "/react-native/cloudflare-agents/human-in-the-loop/useInterrupt"
+  ],
+  "/react-native/cloudflare-agents/human-in-the-loop/governed-actions": [
+   "/react-native/cloudflare-agents/custom-look-and-feel/headless-ui",
+   "/react-native/cloudflare-agents/frontend-tools",
+   "/react-native/cloudflare-agents/human-in-the-loop",
+   "/react-native/cloudflare-agents/human-in-the-loop/useInterrupt"
+  ],
+  "/react-native/cloudflare-agents/human-in-the-loop/useInterrupt": [
+   "/react-native/cloudflare-agents/human-in-the-loop",
+   "/react-native/cloudflare-agents/human-in-the-loop/headless"
+  ],
+  "/react-native/cloudflare-agents/quickstart": [
+   "/react-native/cloudflare-agents/backend/copilot-runtime",
+   "/react-native/cloudflare-agents/build-with-agents",
+   "/react-native/cloudflare-agents/cli"
+  ]
+ }
+}

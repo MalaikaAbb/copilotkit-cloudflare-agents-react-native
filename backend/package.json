@@ -1,0 +1,23 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "@ag-ui/a2ui-toolkit": "^0.0.5",
+    "@ag-ui/cloudflare-agents": "^0.2.2",
+    "@ai-sdk/openai": "^4.0.143",
+    "agents": "^0.38.1",
+    "ai": "^7.1.18",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "wrangler": "^4.177.0"
+  }
+}

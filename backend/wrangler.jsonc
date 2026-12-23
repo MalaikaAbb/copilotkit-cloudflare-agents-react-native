@@ -1,0 +1,16 @@
+// ADDED: the Cloudflare quickstart's wrangler.jsonc (Assistant), plus one binding and migration class
+// per showcase agent the guide pages use. wrangler dev runs it locally (workerd); no Cloudflare account.
+{
+  "name": "agent",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-09-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "durable_objects": {
+    "bindings": [
+      { "name": "Assistant", "class_name": "Assistant" },
+      { "name": "Showcase", "class_name": "Showcase" },
+      { "name": "Interrupt", "class_name": "Interrupt" }
+    ]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Assistant", "Showcase", "Interrupt"] }]
+}
