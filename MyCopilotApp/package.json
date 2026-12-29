@@ -10,7 +10,7 @@
     "test": "jest"
   },
   "dependencies": {
-    "@ag-ui/client": "^1.0.8",
+    "@ag-ui/client": "^1.0.9",
     "@copilotkit/react-native": "^1.93.2",
     "@copilotkit/runtime": "^1.93.2",
     "@gorhom/bottom-sheet": "^5.2.14",
